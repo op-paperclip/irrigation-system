@@ -43,7 +43,7 @@ https://github.com/user-attachments/assets/204765c1-4374-4a0f-8893-c486aeb6acc6
 The water reservoir is based on an 8-litre box with a float-operated valve. The box can be connected to a water tap using an M20 connector.
 
 <p align="center">
-  <img src="assets/Flowercare.jpg" alt="Flower Care sensor" width="480">
+  <img src="assets/Flowercare.jpg" alt="Flower Care sensor" width="320">
 </p>
 
 ### Water reservoir
@@ -51,11 +51,11 @@ The water reservoir is based on an 8-litre box with a float-operated valve. The 
 The reservoir stores the water used by the pump. The float-operated valve controls the water level inside the box.
 
 <p align="center">
-  <img src="assets/Float-Operated-Valve.jpg" alt="Float-operated valve reservoir" width="480">
+  <img src="assets/Float-Operated-Valve.jpg" alt="Float-operated valve reservoir" width="320">
 </p>
 
 <p align="center">
-  <img src="assets/Inside.jpg" alt="Inside of the reservoir" width="480">
+  <img src="assets/Inside.jpg" alt="Inside of the reservoir" width="320">
 </p>
 
 The reservoir can be connected to a water tap using the M20 connector.
