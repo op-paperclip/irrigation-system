@@ -10,9 +10,8 @@ The Flower Care sensor is read once every **10 minutes** to reduce BLE activity 
 
 The video below shows the irrigation system during a function test.
 
-<video src="assets/Function_test.mp4" controls width="720">
-  Your browser does not support the video tag.
-</video>
+https://github.com/user-attachments/assets/204765c1-4374-4a0f-8893-c486aeb6acc6
+
 
 ## Features
 
